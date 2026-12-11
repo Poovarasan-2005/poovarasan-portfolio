@@ -22,6 +22,8 @@ export default function ScrollToTop() {
       onClick={handleScrollTop}
       className={`scroll-top-btn ${visible ? 'scroll-top-btn--visible' : ''}`}
       aria-label="Scroll back to top"
+      aria-hidden={!visible}
+      tabIndex={visible ? 0 : -1}
       title="Back to top"
     >
       <ArrowUp size={19} />

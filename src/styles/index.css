@@ -437,6 +437,12 @@ textarea {
   border-top: 1px solid var(--border-subtle);
 }
 
+@media (min-width: 960px) {
+  .mobile-drawer {
+    display: none;
+  }
+}
+
 .mobile-drawer .nav-link {
   font-size: 1.05rem;
   padding: 12px 16px;
@@ -1271,13 +1277,16 @@ textarea {
   justify-content: center;
   cursor: pointer;
   opacity: 0;
+  visibility: hidden;
   pointer-events: none;
   transform: translateY(10px);
-  transition: opacity var(--transition-fast), transform var(--transition-fast);
+  transition: opacity var(--transition-fast), visibility var(--transition-fast),
+    transform var(--transition-fast);
 }
 
 .scroll-top-btn--visible {
   opacity: 1;
+  visibility: visible;
   pointer-events: auto;
   transform: translateY(0);
 }

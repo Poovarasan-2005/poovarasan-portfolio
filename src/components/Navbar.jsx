@@ -11,8 +11,17 @@ export default function Navbar({ activeSection, theme, onToggleTheme, isNotFound
         setMenuOpen(false);
       }
     };
+    const handleResize = () => {
+      if (window.innerWidth >= 960) {
+        setMenuOpen(false);
+      }
+    };
     window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
+    window.addEventListener('resize', handleResize);
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+      window.removeEventListener('resize', handleResize);
+    };
   }, []);
 
   const handleNavClick = (event, id) => {
