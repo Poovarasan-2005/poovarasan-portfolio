@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#172554" />
+    </linearGradient>
+    <linearGradient id="accent2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="16" fill="url(#bg2)" />
+  <rect x="24" y="24" width="752" height="402" rx="12" fill="#090d16" stroke="#334155" stroke-width="1.5" />
+  <circle cx="48" cy="48" r="6" fill="#ef4444" fill-opacity="0.8" />
+  <circle cx="68" cy="48" r="6" fill="#f59e0b" fill-opacity="0.8" />
+  <circle cx="88" cy="48" r="6" fill="#10b981" fill-opacity="0.8" />
+  <rect x="118" y="40" width="276" height="16" rx="8" fill="#1e293b" />
+  <text x="132" y="52" fill="#94a3b8" font-family="monospace" font-size="10">GuardAgent AI — 4-Stage Security Pipeline</text>
+
+  <!-- 4 Pipeline Stages -->
+  <rect x="48" y="90" width="160" height="132" rx="10" fill="#111827" stroke="#3b82f6" stroke-opacity="0.55" />
+  <text x="64" y="114" fill="#60a5fa" font-family="monospace" font-size="10">STAGE 01</text>
+  <text x="64" y="136" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">Injection Scanner</text>
+  <text x="64" y="158" fill="#94a3b8" font-family="sans-serif" font-size="10">Jailbreak Personas</text>
+  <text x="64" y="176" fill="#94a3b8" font-family="sans-serif" font-size="10">Delimiter Spoofing</text>
+  <text x="64" y="194" fill="#94a3b8" font-family="sans-serif" font-size="10">Base64 Obfuscation</text>
+
+  <rect x="229" y="90" width="160" height="132" rx="10" fill="#111827" stroke="#8b5cf6" stroke-opacity="0.55" />
+  <text x="245" y="114" fill="#a78bfa" font-family="monospace" font-size="10">STAGE 02</text>
+  <text x="245" y="136" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">PII &amp; Secret Guard</text>
+  <text x="245" y="158" fill="#94a3b8" font-family="sans-serif" font-size="10">API Keys &amp; JWTs</text>
+  <text x="245" y="176" fill="#94a3b8" font-family="sans-serif" font-size="10">Luhn Cards &amp; SSN</text>
+  <text x="245" y="194" fill="#94a3b8" font-family="sans-serif" font-size="10">Auto-Redaction</text>
+
+  <rect x="410" y="90" width="160" height="132" rx="10" fill="#111827" stroke="#06b6d4" stroke-opacity="0.55" />
+  <text x="426" y="114" fill="#22d3ee" font-family="monospace" font-size="10">STAGE 03</text>
+  <text x="426" y="136" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">Policy &amp; RBAC</text>
+  <text x="426" y="158" fill="#94a3b8" font-family="sans-serif" font-size="10">Tool-Call Controls</text>
+  <text x="426" y="176" fill="#94a3b8" font-family="sans-serif" font-size="10">GuardCode Traces</text>
+  <text x="426" y="194" fill="#94a3b8" font-family="sans-serif" font-size="10">Rule Verification</text>
+
+  <rect x="591" y="90" width="160" height="132" rx="10" fill="#111827" stroke="#10b981" stroke-opacity="0.55" />
+  <text x="607" y="114" fill="#34d399" font-family="monospace" font-size="10">STAGE 04</text>
+  <text x="607" y="136" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">Semantic Verifier</text>
+  <text x="607" y="158" fill="#94a3b8" font-family="sans-serif" font-size="10">ALLOW / REDACT</text>
+  <text x="607" y="176" fill="#94a3b8" font-family="sans-serif" font-size="10">BLOCK Decisions</text>
+  <text x="607" y="194" fill="#94a3b8" font-family="sans-serif" font-size="10">Audit Trace Store</text>
+
+  <!-- Connector lines -->
+  <path d="M210 156 L227 156" stroke="#60a5fa" stroke-width="2" />
+  <path d="M391 156 L408 156" stroke="#a78bfa" stroke-width="2" />
+  <path d="M572 156 L589 156" stroke="#22d3ee" stroke-width="2" />
+
+  <!-- Bottom Modules -->
+  <rect x="48" y="252" width="222" height="142" rx="10" fill="#111827" stroke="#334155" />
+  <text x="66" y="280" fill="#e2e8f0" font-family="sans-serif" font-size="12" font-weight="600">Protected Agent Sandbox</text>
+  <text x="66" y="304" fill="#94a3b8" font-family="sans-serif" font-size="10">DevOps · Finance · Healthcare</text>
+  <rect x="66" y="324" width="186" height="48" rx="6" fill="#1e293b" />
+  <text x="78" y="346" fill="#60a5fa" font-family="monospace" font-size="10">Pre &amp; Post Guardrails</text>
+  <text x="78" y="362" fill="#94a3b8" font-family="monospace" font-size="9">Live Trace Inspection</text>
+
+  <rect x="289" y="252" width="222" height="142" rx="10" fill="#111827" stroke="#334155" />
+  <text x="307" y="280" fill="#e2e8f0" font-family="sans-serif" font-size="12" font-weight="600">Red-Team Attack Lab</text>
+  <text x="307" y="304" fill="#94a3b8" font-family="sans-serif" font-size="10">Automated Threat Probing</text>
+  <rect x="307" y="324" width="186" height="48" rx="6" fill="#1e293b" />
+  <text x="319" y="346" fill="#f87171" font-family="monospace" font-size="10">Adversarial Prompts</text>
+  <text x="319" y="362" fill="#94a3b8" font-family="monospace" font-size="9">Policy Regression Tests</text>
+
+  <rect x="530" y="252" width="222" height="142" rx="10" fill="#111827" stroke="#334155" />
+  <text x="548" y="280" fill="#e2e8f0" font-family="sans-serif" font-size="12" font-weight="600">Policy Studio &amp; Audit Logs</text>
+  <text x="548" y="304" fill="#94a3b8" font-family="sans-serif" font-size="10">SQLite Persistence &amp; Export</text>
+  <rect x="548" y="324" width="186" height="48" rx="6" fill="#1e293b" />
+  <text x="560" y="346" fill="#34d399" font-family="monospace" font-size="10">Searchable Audit Trail</text>
+  <text x="560" y="362" fill="#94a3b8" font-family="monospace" font-size="9">FastAPI + React + Vite</text>
+</svg>
